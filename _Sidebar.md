@@ -1,1 +1,5 @@
-A walkthrough on how to use this compiler
+## Table of Contents
+
+- [[Home]]
+- [[Getting Started]]
+
