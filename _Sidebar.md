@@ -1,6 +1,6 @@
 # Table of Contents
 
-### Getting Started
+## Getting Started
 - [[Installation]]
 - [[Hello, World!]]
 
