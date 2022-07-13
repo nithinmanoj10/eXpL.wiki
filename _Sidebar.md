@@ -3,8 +3,7 @@
 ## Getting Started
 - [[Installation]]
 - [[Hello, World!]]
-
-## Program Structure
+- [[Program Structure]]
 
 ## Data Types
 - [[Primitive Types]]
