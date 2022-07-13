@@ -15,7 +15,26 @@ int main() {
     enddecl
 
     begin
-        
+        sum = 10;
+        // --- snip ---
+
+        return 1;
+    end;
+}
+```
+
+## String Literals
+
+String variables are declared using the ```str``` keyword.
+
+```
+int main() {
+    decl
+        str message;    // string message declared locally within main()
+    enddecl
+
+    begin
+        message = "Hello, world!";
         // --- snip ---
 
         return 1;
