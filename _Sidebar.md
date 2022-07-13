@@ -4,3 +4,10 @@
 - [[Installation]]
 - [[Hello, World!]]
 
+## Program Structure
+
+## Data Types
+- [[Primitive Types]]
+- [[Pointers]]
+- [[Tuples]]
+- [[User Defined Types]]
